@@ -1,0 +1,7 @@
+datasets
+evaluate
+jupyter
+numpy
+seqeval
+torch
+transformers
