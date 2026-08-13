@@ -55,9 +55,4 @@ print(ner("Mustafa Kemal Atatürk Ankara'da yaşamıştır."))
 
 Beklenen temel çıktı: `Mustafa Kemal Atatürk → PER`, `Ankara → LOC`.
 
-## Notlar
-
-- Manuel örnekler özellikle kişi/yer/kurum anlamı bağlama göre değişebilen sözcükler içerir.
-- `berturk-ner/` eğitim checkpoint'lerini, `berturk-ner-final/` teslimde kullanılacak final modeli içerir.
-
 
